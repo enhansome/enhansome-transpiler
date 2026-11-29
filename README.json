@@ -22,11 +22,11 @@
                     "id": 91151442,
                     "language": "Rust",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T13:37:48Z",
-                    "open_issues": 406,
+                    "last_commit": "2026-11-29T00:37:49Z",
+                    "open_issues": 408,
                     "owner": "PyO3",
                     "repo": "pyo3",
-                    "stars": 16391,
+                    "stars": 16400,
                     "topics": [
                       "binding",
                       "ffi",
@@ -49,7 +49,7 @@
                 "open_issues": 124,
                 "owner": "py2many",
                 "repo": "py2many",
-                "stars": 1351,
+                "stars": 1352,
                 "topics": [
                   "ast",
                   "dart",
@@ -270,7 +270,7 @@
                 "open_issues": 409,
                 "owner": "immunant",
                 "repo": "c2rust",
-                "stars": 4856,
+                "stars": 4857,
                 "topics": [
                   "memory-safety",
                   "migration",
@@ -461,7 +461,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:07:22.797Z",
+    "last_updated": "2026-11-29T00:47:01.214Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome transpilers.",
