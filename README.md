@@ -4,8 +4,8 @@
 
 ### Multi Language
 
-* [py2many](https://github.com/adsharma/py2many) ⭐ 1,352 | 🐛 124 | 🌐 Python | 📅 2026-11-03 py2many can transpile a subset of python to
-  * Rust - standalone as well as [pyO3](https://github.com/PyO3/pyo3) ⭐ 16,400 | 🐛 408 | 🌐 Rust | 📅 2026-11-29 extension.
+* [py2many](https://github.com/adsharma/py2many) ⭐ 1,353 | 🐛 124 | 🌐 Python | 📅 2026-11-03 py2many can transpile a subset of python to
+  * Rust - standalone as well as [pyO3](https://github.com/PyO3/pyo3) ⭐ 16,412 | 🐛 405 | 🌐 Rust | 📅 2026-11-29 extension.
   * C++
   * Go
   * Julia
@@ -49,4 +49,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
